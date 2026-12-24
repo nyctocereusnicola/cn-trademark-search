@@ -81,9 +81,9 @@ agent_created: true
 
 ### Phase 3 — 第三方数据层（找线索、拿字段）
 
-- **检索式**（WebSearch，中文结果最好）：`"<名称>" 商标 注册号`、`"<名称>" 商标 国际分类 状态`、`site:tmkoo.com <名称>`、`"<名称>" 商标 驳回`、`"<名称>" 商标 无效`。
+- **检索式**（用宿主自带的联网检索/网页读取；WorkBuddy 为 WebSearch/WebFetch，豆包工作为联网搜索；中文结果最好）：`"<名称>" 商标 注册号`、`"<名称>" 商标 国际分类 状态`、`site:tmkoo.com <名称>`、`"<名称>" 商标 驳回`、`"<名称>" 商标 无效`。
 - **详情页取字段**（WebFetch 或脚本）：
-  - 标库网 `tmkoo.com/detail/<hash>` — 服务端渲染，可直取（脚本已适配）
+  - 标库网 `tmkoo.com/detail/<hash>` — 服务端渲染，可直取（脚本已适配；抓取用宿主网页读取或 `python scripts/tm_search.py detail <url>`）
   - 猪八戒 `dm.zbj.com/trademark/n<id>.html` — 在售标详情，可直取（脚本已适配）
   - 企查查 `qcc.com/brandDetail/<hash>.html` — 标题与摘要可读，正文 JS 渲染；靠搜索摘要取字段，或浏览器
   - 查商标 `chatm.com/detail/<id>.html` — 字段全（状态/流程/商品项），本次实测 429 限流，换时段/浏览器

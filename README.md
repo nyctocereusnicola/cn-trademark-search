@@ -39,6 +39,18 @@ Details, URL patterns and pitfalls: [`references/platforms.md`](references/platf
 
 ---
 
+## Host compatibility
+
+| Host | Loads `SKILL.md`? | Notes |
+|---|---|---|
+| **WorkBuddy** | ✅ | Copy to `~/.workbuddy/skills/`; uses WebSearch/WebFetch + local Python |
+| **Claude Code / Codex / other SKILL.md agents** | ✅ | Any dir that reads `SKILL.md` + `references/` + `scripts/` |
+| **Doubao PC 豆包工作 (工作模式 · 本地电脑)** | ✅ | `技能·连接器·伙伴 → 我的技能 → 上传技能`: drop the folder or a zip with `SKILL.md` at the zip root. Must be in **工作模式 · 本地电脑** (对话模式 can't run scripts); needs 联网 + Python 3 to run `tm_search.py` |
+| **Coze / 扣子编程** | ✅ | Upload the folder as `.zip` / `.skill` (SKILL.md at root); runs in its cloud sandbox — internet access required for the script |
+| **Doubao mobile app / web chat** | ❌ | No local script or file execution → use as a prompt guide only, or ask for the checklist output |
+
+Format notes that matter for Doubao: folder name must equal the `name` in `SKILL.md` frontmatter (`cn-trademark-search`), and `SKILL.md` must sit at the root of the uploaded folder/zip (not nested one level down). Tool names in `SKILL.md` are host-neutral: "联网检索/网页读取" maps to whatever search/browse tool the host provides.
+
 ## Repo layout
 
 ```
