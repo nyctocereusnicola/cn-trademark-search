@@ -1,8 +1,8 @@
 # cn-trademark-search
 
-**EN** · An agent skill for **China trademark screening** — check whether a brand name is registrable, map class / similar-group risk, scan live-for-sale marks, and pick usable names **by category**. Built for brand strategists and naming work. Works with any host that loads `SKILL.md` (WorkBuddy, Claude Code, Doubao PC 工作模式, Coze, etc.).
+**EN** · An agent skill for **China trademark screening** — check whether a brand name is registrable, map class / similar-group risk, scan live-for-sale marks, and pick usable names **by category**. Built for brand strategists and naming work. Works with any host that loads `SKILL.md` (WorkBuddy, Claude Code, Doubao PC 工作模式, Coze, etc.). Quick install/share guide: [`INSTALL.md`](INSTALL.md).
 
-**中文** · 一个做**中国商标初筛**的智能体技能——判断品牌名能不能注册、映射类别/类似群组风险、扫在售现成标，以及**按品类反向选可用名**。为品牌策略与命名工作而做，任何能加载 `SKILL.md` 的宿主都能用（WorkBuddy、Claude Code、豆包电脑版工作模式、扣子等）。全文中英对照，英文在前、中文在后。
+**中文** · 一个做**中国商标初筛**的智能体技能——判断品牌名能不能注册、映射类别/类似群组风险、扫在售现成标，以及**按品类反向选可用名**。为品牌策略与命名工作而做，任何能加载 `SKILL.md` 的宿主都能用（WorkBuddy、Claude Code、豆包电脑版工作模式、扣子等）。安装/分发指引见 [`INSTALL.md`](INSTALL.md)。全文中英对照，英文在前、中文在后。
 
 ---
 
